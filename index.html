@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practica tu UPD · Programación didáctica y situaciones de aprendizaje del medio social en Educación Infantil (LOMLOE)</title>
+<meta name="claude:search" content="Asistente web en abierto para analizar y crear Unidades de Programación Didáctica (UPD) de Educación Infantil paso a paso, con situaciones de aprendizaje, criterios del currículo, metodología, evaluación y DUA. Portada institucional en rojo y negro, checklist de análisis, asistente de 12 pasos con vista previa y exportación a Word. Similar a un generador de programaciones didácticas LOMLOE.">
+<meta name="description" content="Recurso educativo abierto para analizar y diseñar Unidades de Programación Didáctica (UPD) y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil, conforme a la LOMLOE, el Real Decreto 95/2022 y el Decreto 36/2022 de la Comunidad de Madrid. Universidad Rey Juan Carlos.">
+<meta name="keywords" content="programación didáctica, unidad de programación didáctica, conocimiento del medio social, didáctica del conocimiento del medio social, medio social, UPD, situaciones de aprendizaje, Educación Infantil, LOMLOE, didáctica de las ciencias sociales, recurso educativo abierto, DUA">
+<meta name="author" content="Cristina Prego de Oliver López">
+<meta name="license" content="CC BY-SA 4.0">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">
+<link rel="canonical" href="https://drcp-77.github.io/programacion-didactica-infantil/">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#app">Saltar al contenido</a>
+
+<header class="cabecera" role="banner">
+  <div>
+    <p class="inst">Universidad Rey Juan Carlos · Área de Didáctica de las Ciencias Sociales</p>
+    <p class="inst autora-cab">Dra. Cristina Prego de Oliver López</p>
+    <p class="marca"><a href="#inicio">Practica tu UPD</a></p>
+  </div>
+  <div class="herramientas">
+    <a class="btn-cab" id="btn-inicio" href="#inicio" style="text-decoration:none">⌂ Inicio</a>
+    <button class="btn-cab" id="btn-lectura" aria-expanded="false" aria-controls="panel-lectura">Aa Lectura</button>
+    <button class="btn-cab btn-cab-audio" id="btn-leer-pantalla">🔊 Leer esta pantalla</button>
+    <a class="btn-cab" href="#instrucciones" style="text-decoration:none">Instrucciones</a>
+  </div>
+</header>
+
+<div class="panel-lectura" id="panel-lectura" hidden>
+  <fieldset>
+    <legend>Tamaño de letra</legend>
+    <div class="grupo-opc" data-pref="escala">
+      <button class="opc" data-valor="0.9" aria-pressed="false">A−</button>
+      <button class="opc" data-valor="1" aria-pressed="true">A</button>
+      <button class="opc" data-valor="1.25" aria-pressed="false">A+</button>
+      <button class="opc" data-valor="1.5" aria-pressed="false">A++</button>
+      <button class="opc" data-valor="2" aria-pressed="false">Doble</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Color de fondo</legend>
+    <div class="grupo-opc" data-pref="fondo">
+      <button class="opc muestra-blanco" data-valor="blanco" aria-pressed="true">Blanco</button>
+      <button class="opc muestra-crema" data-valor="crema" aria-pressed="false">Crema</button>
+      <button class="opc muestra-azul" data-valor="azul" aria-pressed="false">Azul suave</button>
+      <button class="opc muestra-gris" data-valor="gris" aria-pressed="false">Gris suave</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Espaciado</legend>
+    <div class="grupo-opc" data-pref="espaciado">
+      <button class="opc" data-valor="normal" aria-pressed="true">Normal</button>
+      <button class="opc" data-valor="amplio" aria-pressed="false">Amplio</button>
+    </div>
+  </fieldset>
+  <fieldset class="btn-cab-audio">
+    <legend>Voz</legend>
+    <label for="sel-voz" class="solo-lector">Voz de lectura</label>
+    <select id="sel-voz" style="margin:0;max-width:300px"></select>
+    <button class="opc" id="probar-voz" type="button">🔊 Probar</button>
+  </fieldset>
+  <fieldset class="btn-cab-audio">
+    <legend>Velocidad de lectura</legend>
+    <div class="grupo-opc" data-pref="velocidad">
+      <button class="opc" data-valor="0.85" aria-pressed="false">Lenta</button>
+      <button class="opc" data-valor="1" aria-pressed="true">Normal</button>
+      <button class="opc" data-valor="1.15" aria-pressed="false">Rápida</button>
+    </div>
+  </fieldset>
+</div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="pie" role="contentinfo">
+  <div class="pie-int">
+    <nav aria-label="Información del recurso">
+      <a href="#instrucciones">Instrucciones</a>
+      <a href="#referencias">Referencias</a>
+      <a href="#creditos">Créditos</a>
+      <a href="#licencia">Licencia y cómo citar</a>
+      <a href="#accesibilidad">Accesibilidad</a>
+    </nav>
+    <div class="cita-pie">
+      <p class="cita-tit"><strong>Cómo citar este recurso</strong></p>
+      <div class="cita-caja">
+        <p id="cita-texto"></p>
+        <button type="button" class="btn-copiar" id="btn-copiar-cita" aria-label="Copiar la cita" title="Copiar la cita">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span class="txt-copiar">Copiar</span>
+        </button>
+      </div>
+    </div>
+    <p>Dra. Cristina Prego de Oliver López · Universidad Rey Juan Carlos · Área de Didáctica de las Ciencias Sociales</p>
+    <p><a href="mailto:cristina.prego@urjc.es">cristina.prego@urjc.es</a> · <a href="https://orcid.org/0000-0001-7997-7700" target="_blank" rel="noopener">ORCID 0000-0001-7997-7700</a> · <a href="https://pregodeoliver-lopez.com" target="_blank" rel="noopener">pregodeoliver-lopez.com</a></p>
+    <p><a href="https://drcp-77.github.io/programacion-didactica-infantil/" target="_blank" rel="noopener">drcp-77.github.io/programacion-didactica-infantil</a> · <a href="https://github.com/drcp-77/programacion-didactica-infantil" target="_blank" rel="noopener">Código fuente en GitHub</a></p>
+    <p>Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Versión <span id="pie-version"></span> · Este recurso no recoge datos: lo que escribes se queda en tu dispositivo.</p>
+  </div>
+</footer>
+
+<div class="barra-audio" id="barra-audio" hidden role="region" aria-label="Control de audio">
+  <span aria-live="polite" id="estado-audio">Leyendo…</span>
+  <button id="audio-pausa">⏸ Pausa</button>
+  <button id="audio-parar">⏹ Parar</button>
+</div>
+
+<script src="vendor/jszip.min.js"></script>
+<script src="data/listas.js"></script>
+<script src="data/textos.js"></script>
+<script src="data/curriculo-madrid.js"></script>
+<script src="js/docx.js"></script>
+<script src="data/actividades.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

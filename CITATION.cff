@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Si usas este recurso, cítalo así."
+title: "Practica tu UPD. Asistente para diseñar Unidades de Programación Didáctica y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil"
+type: software
+authors:
+  - family-names: "Prego de Oliver López"
+    given-names: "Cristina"
+    orcid: "https://orcid.org/0000-0001-7997-7700"
+    affiliation: "Universidad Rey Juan Carlos, Área de Didáctica de las Ciencias Sociales"
+version: "1.0"
+date-released: "2026-12-14"
+license: CC-BY-SA-4.0
+url: "https://drcp-77.github.io/programacion-didactica-infantil/"
+repository-code: "https://github.com/drcp-77/programacion-didactica-infantil"
+keywords:
+  - "Educación Infantil"
+  - "programación didáctica"
+  - "situaciones de aprendizaje"
+  - "conocimiento del medio social"
+  - "Didáctica de las Ciencias Sociales"
+  - "LOMLOE"
+  - "Decreto 36/2022"
+  - "Comunidad de Madrid"
+  - "recurso educativo abierto"
+  - "DUA"
