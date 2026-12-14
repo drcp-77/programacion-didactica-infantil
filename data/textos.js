@@ -275,7 +275,7 @@ window.TEXTOS = {
   ],
 
   url: "https://drcp-77.github.io/programacion-didactica-infantil/", /* dirección pública (GitHub Pages) */
-  cita: "Prego de Oliver López, C. (2026). <em>Practica tu UPD. Asistente para diseñar Unidades de Programación Didáctica y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil</em> (Versión 1.0) [Recurso educativo en abierto]. Área de Didáctica de las Ciencias Sociales, Universidad Rey Juan Carlos. [URL]",
+  cita: "Prego de Oliver López, C. (2026). <em>Practica tu UPD. Asistente para diseñar Unidades de Programación Didáctica y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil</em> (Versión 1.0) [Recurso educativo en abierto]. Área de Didáctica de las Ciencias Sociales, Universidad Rey Juan Carlos. https://doi.org/10.5281/zenodo.25213575",
 
 
 };
