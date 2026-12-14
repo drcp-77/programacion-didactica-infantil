@@ -1,0 +1,19 @@
+{
+  "title": "Practica tu UPD. Asistente para diseñar Unidades de Programación Didáctica y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil",
+  "upload_type": "lesson",
+  "version": "1.0",
+  "language": "spa",
+  "license": "cc-by-sa-4.0",
+  "creators": [
+    {
+      "name": "Prego de Oliver López, Cristina",
+      "affiliation": "Universidad Rey Juan Carlos",
+      "orcid": "0000-0001-7997-7700"
+    }
+  ],
+  "description": "<p>Recurso educativo en abierto (aplicación web) que guía, paso a paso, el análisis y el diseño de Unidades de Programación Didáctica (UPD) y sus situaciones de aprendizaje de conocimiento del medio social en Educación Infantil, con el texto literal del currículo de la Comunidad de Madrid (Decreto 36/2022 y Orden 460/2023). Solo para la Comunidad de Madrid. Diseñado para la asignatura Didáctica del Conocimiento del Medio Social del Grado en Educación Infantil (Universidad Rey Juan Carlos). Incluye ayudas con ejemplos, banco de actividades, evaluación vinculada a criterios, opciones de lectura y audio, y descarga en Word y PDF. No recoge datos personales.</p>",
+  "keywords": ["Educación Infantil", "programación didáctica", "situaciones de aprendizaje", "conocimiento del medio social", "Didáctica de las Ciencias Sociales", "LOMLOE", "Decreto 36/2022", "Comunidad de Madrid", "recurso educativo abierto", "DUA"],
+  "related_identifiers": [
+    {"identifier": "https://drcp-77.github.io/programacion-didactica-infantil/", "relation": "isDocumentedBy", "resource_type": "other"}
+  ]
+}
