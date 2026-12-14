@@ -3,10 +3,15 @@
 **Asistente para diseñar Unidades de Programación Didáctica y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil**
 (LOMLOE · Decreto 36/2022, Comunidad de Madrid)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25213575.svg)](https://doi.org/10.5281/zenodo.25213575)
+
 Recurso educativo en abierto · Versión 1.0 · Actualizado el 14 de diciembre de 2026
 
-**Acceso al recurso:** https://drcp-77.github.io/programacion-didactica-infantil/
-**Código fuente:** https://github.com/drcp-77/programacion-didactica-infantil
+- **Acceso al recurso:** https://drcp-77.github.io/programacion-didactica-infantil/
+- **Código fuente:** https://github.com/drcp-77/programacion-didactica-infantil
+- **DOI (versión 1.0):** [10.5281/zenodo.25213575](https://doi.org/10.5281/zenodo.25213575)
+- **DOI (todas las versiones):** [10.5281/zenodo.25213574](https://doi.org/10.5281/zenodo.25213574)
+- **Repositorio institucional:** depositado en BURJC-Digital (Universidad Rey Juan Carlos)
 
 **Autora:** Dra. Cristina Prego de Oliver López
 Universidad Rey Juan Carlos · Área de Didáctica de las Ciencias Sociales
@@ -27,7 +32,7 @@ No requiere registro ni recoge datos: lo que se escribe se queda en el dispositi
 
 ## Cómo citar
 
-Prego de Oliver López, C. (2026). *Practica tu UPD. Asistente para diseñar Unidades de Programación Didáctica y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil* (Versión 1.0) [Recurso educativo en abierto]. Área de Didáctica de las Ciencias Sociales, Universidad Rey Juan Carlos. https://drcp-77.github.io/programacion-didactica-infantil/
+Prego de Oliver López, C. (2026). *Practica tu UPD. Asistente para diseñar Unidades de Programación Didáctica y situaciones de aprendizaje de conocimiento del medio social en Educación Infantil* (Versión 1.0) [Recurso educativo en abierto]. Área de Didáctica de las Ciencias Sociales, Universidad Rey Juan Carlos. https://doi.org/10.5281/zenodo.25213575
 
 ## Licencia
 
